@@ -36,4 +36,4 @@ We make desktop apps that start quickly, stay light on memory and respect your p
 
 - **Found a bug or have an idea?** Open an issue in that project's repository.
 - **Want to contribute?** Pull requests are welcome. Start with the project's README. Ember Player and EmberGrab also have `BUILDING.md` and `DEVELOPMENT.md` explaining how to build and test.
-- **Security issue?** Please don't open a public issue. Report it privately from the repository's **Security** tab using **Report a vulnerability**.
+- **Security issue?** Please don't post the details publicly. For Ember Code and Ember Code Plugins, report it privately from the repository's **Security** tab (**Report a vulnerability**). For other projects, open an issue asking for a private contact, without including any details of the problem.
