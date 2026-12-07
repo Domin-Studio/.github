@@ -1,107 +1,86 @@
 <h1 align="center">Domin Studio</h1>
 
 <p align="center">
-  <strong>Independent ideas. Real products. Different possibilities.</strong>
+  <strong>Fast, native, free software for Windows, built in Rust.</strong><br>
+  No accounts, no subscriptions, no telemetry, no ads.
 </p>
 
 <p align="center">
-  Domin Studio is an independent company behind a growing collection of software products, digital platforms, communities and business ventures.
-</p>
-
-<p align="center">
-  <a href="#about-us">About Us</a> ·
-  <a href="#our-products">Products</a> ·
-  <a href="#our-ventures">Ventures</a> ·
-  <a href="#get-involved">Get Involved</a>
+  <a href="#our-software">Software</a> ·
+  <a href="#plugins-and-marketplaces">Plugins</a> ·
+  <a href="#how-we-build">How we build</a> ·
+  <a href="#get-involved">Get involved</a>
 </p>
 
 ---
 
-## About Us
+## Our software
 
-**Domin Studio is an independent company that creates, develops and operates products, platforms, brands and digital ventures.**
+<table>
+  <tr>
+    <td width="96" align="center" valign="top">
+      <a href="https://github.com/Domin-Studio/Ember-Code"><img src="https://raw.githubusercontent.com/Domin-Studio/Ember-Code/main/assets/brand/ember-icon.svg" width="64" alt="Ember Code logo"></a>
+    </td>
+    <td valign="top">
+      <h3><a href="https://github.com/Domin-Studio/Ember-Code">Ember Code</a></h3>
+      A native code editor: one small program instead of a browser engine. Language servers, Git, an integrated
+      terminal, a debugger, a Claude chat panel, and a sandboxed WebAssembly plugin system where every plugin
+      shows its permissions before it runs.<br>
+      <sub><b>Status:</b> pre-alpha, no release yet. Build from source.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="96" align="center" valign="top">
+      <a href="https://github.com/Domin-Studio/EmberGrab"><img src="https://raw.githubusercontent.com/Domin-Studio/EmberGrab/main/assets/brand/embergrab-icon.svg" width="64" alt="EmberGrab logo"></a>
+    </td>
+    <td valign="top">
+      <h3><a href="https://github.com/Domin-Studio/EmberGrab">EmberGrab</a></h3>
+      A desktop downloader for video and audio. Paste a link, pick the format and quality, download. It shows
+      what you'll get before it starts and copies streams without re-encoding whenever it can. Includes a queue,
+      pause and resume, playlists and subtitles.<br>
+      <sub><b>Status:</b> <a href="https://github.com/Domin-Studio/EmberGrab/releases">v0.1.0 released</a>: installer or portable ZIP.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="96" align="center" valign="top">💡</td>
+    <td valign="top">
+      <h3><a href="https://github.com/Domin-Studio/EmberSync">EmberSync</a></h3>
+      One lightweight app for your PC's RGB lighting and peripherals, across manufacturers. Synchronised effects,
+      DPI and battery for supported devices, and a background service using about 14 MB of memory.<br>
+      <sub><b>Status:</b> early development (v0.1), no release yet.</sub>
+    </td>
+  </tr>
+</table>
 
-We work across different areas of technology, bringing ideas to life through software development, digital services, online communities and independent projects.
+## Plugins and marketplaces
 
-Rather than focusing on a single industry, Domin Studio provides a home for multiple products and ventures, each with its own purpose, identity and audience.
+Both marketplaces live entirely on GitHub: no store server and no account. You submit by pull request, CI checks it,
+and every download is verified by its SHA-256 checksum.
 
-Some of our projects are developed directly under the Domin Studio name, while others operate independently as separate brands and communities.
-
-Our goal is simple: build things worth using, create opportunities and keep exploring new ideas.
-
-## Our Products
-
-Software and digital products developed under Domin Studio.
-
-| Project | Description |
+| Repository | What's in it |
 |---|---|
-| [Ember Player](https://github.com/Domin-Studio/Ember-Player) | A native Windows media player built with Rust, libmpv and Direct3D 11. |
-| [EmberGrab](https://github.com/Domin-Studio/EmberGrab) | A video and audio downloader focused on performance and transparency. |
-| [DominLauncher](https://github.com/Domin-Studio/DominLauncher) | A central place to install, update, repair and manage Domin Studio software. |
-| [Ember Code](https://github.com/Domin-Studio/Ember-Code) | A native code editor with a sandboxed plugin system. |
+| [Ember-Code-Plugins](https://github.com/Domin-Studio/Ember-Code-Plugins) | The official Ember Code plugin catalogue: plugin sources (ESLint, Prettier, Python, Rust & Cargo, Discord Presence, Claude Code and more), the registry index and the manifest schema. |
+| [EmberSync-Marketplace](https://github.com/Domin-Studio/EmberSync-Marketplace) | Community plugins and themes for EmberSync, with guides for making and submitting your own. |
 
-## Our Ventures
+## How we build
 
-Domin Studio also operates and supports independent brands, communities and projects beyond its own software portfolio.
+- **Native and light.** Rust, no Electron. Memory use and start-up time are measured and published, not guessed.
+- **Private.** No telemetry and no accounts. Ember Code keeps API keys in the system's credential store.
+- **Sandboxed plugins.** Plugins for Ember Code and EmberSync run as WebAssembly, with only the permissions you grant.
+- **Honest docs.** Each README says what works today and what's still to come.
+- **Open source.** Apache-2.0 and/or MIT; see each repository for its licence.
 
-### IVDevs
+## Get involved
 
-A Grand Theft Auto IV-focused community and online resource platform.
-
-IVDevs brings together GTA IV enthusiasts through a dedicated website featuring game-related assets, resources, downloads and community content.
-
-The project focuses on preserving, organising and making GTA IV-related resources accessible to the community.
-
-### More Ventures
-
-We also work on other independent projects, experiments and business ideas across different areas.
-
-New ventures can have their own branding, websites, platforms and communities while being part of the wider Domin Studio organisation.
-
-## What We Do
-
-Our activities span several areas:
-
-- **Software & Applications** — Desktop software, utilities, developer tools and native applications.
-- **Web Development** — Websites, online platforms, web applications and digital services.
-- **Digital Communities** — Building and maintaining online communities, platforms and resource hubs.
-- **Technology & Research** — Exploring new technologies, performance optimisation and innovative solutions.
-- **Business Ventures** — Developing, launching and operating independent brands and projects.
-
-## Our Approach
-
-- **Build with purpose.** We focus on creating products and services that solve real problems.
-- **Performance matters.** We value efficient, responsive and reliable technology.
-- **Independent thinking.** We aren't restricted to one industry, technology or type of project.
-- **Privacy and transparency.** We believe users should know how our products work and how their information is handled.
-- **Continuous development.** We believe in improving existing products and exploring new opportunities.
-
-## Technology
-
-We work with different technologies depending on the needs of each project.
-
-Our current areas of development include:
-
-- Rust and native Windows applications
-- C and C++ systems programming
-- JavaScript and TypeScript
-- Backend development and APIs
-- Web technologies and infrastructure
-- Graphics programming and hardware acceleration
-- Open-source tools and software ecosystems
-
-## Get Involved
-
-We welcome people who are interested in our work.
-
-- Explore our repositories and projects.
-- Report bugs or suggest improvements through GitHub Issues.
-- Contribute to projects through pull requests where contributions are welcome.
-- Get in touch regarding collaborations, partnerships or business opportunities.
+- ⭐ Star a project to follow it.
+- 🐛 Report bugs and ideas in a repository's **Issues**.
+- 🔧 Pull requests are welcome. Start with the repository's `CONTRIBUTING.md` where there is one.
+- 🧩 Make a plugin for [Ember Code](https://github.com/Domin-Studio/Ember-Code-Plugins) or a plugin or theme for [EmberSync](https://github.com/Domin-Studio/EmberSync-Marketplace).
+- 🔒 Report security issues privately, never in a public issue: use the repository's **Security** tab where private reporting is enabled.
 
 ---
 
 <p align="center">
-  <strong>Domin Studio</strong><br>
-  Independent by nature. Built with purpose.
+  <sub>Also from Domin Studio: <b>IVDevs</b>, a community and resource hub for Grand Theft Auto IV.</sub><br>
+  <strong>Domin Studio</strong> · Independent by nature. Built with purpose.
 </p>
