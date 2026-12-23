@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320">
+  <title>Domin Studio</title>
+  <rect width="1280" height="320" rx="24" fill="#12324a"/>
+  <!-- quiet grid of dots on the right -->
+  <g fill="#ffffff" opacity="0.08">
+    <circle cx="980" cy="70" r="6"/><circle cx="1040" cy="70" r="6"/><circle cx="1100" cy="70" r="6"/><circle cx="1160" cy="70" r="6"/><circle cx="1220" cy="70" r="6"/>
+    <circle cx="980" cy="130" r="6"/><circle cx="1040" cy="130" r="6"/><circle cx="1100" cy="130" r="6"/><circle cx="1160" cy="130" r="6"/><circle cx="1220" cy="130" r="6"/>
+    <circle cx="980" cy="190" r="6"/><circle cx="1040" cy="190" r="6"/><circle cx="1100" cy="190" r="6"/><circle cx="1160" cy="190" r="6"/><circle cx="1220" cy="190" r="6"/>
+    <circle cx="980" cy="250" r="6"/><circle cx="1040" cy="250" r="6"/><circle cx="1100" cy="250" r="6"/><circle cx="1160" cy="250" r="6"/>
+  </g>
+  <circle cx="1220" cy="250" r="9" fill="#ff8a3d"/>
+  <!-- the mark, 200 px -->
+  <g transform="translate(80 60) scale(0.2)">
+    <rect x="0" y="0" width="1000" height="1000" rx="220" fill="#0c2436"/>
+    <path d="M264 240H476A260 260 0 0 1 476 760H264Z" fill="#ffffff"/>
+    <path d="M384 360H476A140 140 0 0 1 476 640H384Z" fill="#0c2436"/>
+    <circle cx="488" cy="500" r="64" fill="#ff8a3d"/>
+  </g>
+  <text x="320" y="160" fill="#ffffff" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="76" font-weight="700">Domin Studio</text>
+  <text x="322" y="218" fill="#c9d6e0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="30">Desktop software for Windows, made in the open.</text>
+  <rect x="322" y="246" width="64" height="6" rx="3" fill="#ff8a3d"/>
+</svg>
